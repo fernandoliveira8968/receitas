@@ -1,0 +1,62 @@
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    background: #faf6f0;
+    color: #2b2b2b;
+    line-height: 1.6;
+}
+
+main, .conteudo {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 1.5rem 1rem;
+}
+
+h1, h2 { color: #7a2e0e; }
+
+a { color: #b5441a; }
+
+.menu {
+    background: #7a2e0e;
+    padding: 0.8rem 1rem;
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    color: #fff;
+    text-decoration: none;
+    padding: 0.2rem 0.6rem;
+    border-radius: 4px;
+}
+
+.menu a:hover { background: rgba(255, 255, 255, 0.2); }
+.menu a.ativo { background: #fff; color: #7a2e0e; }
+
+.filtro { margin-bottom: 1.5rem; }
+.filtro select { padding: 0.3rem; margin-left: 0.4rem; }
+
+.meta { color: #666; font-style: italic; }
+
+.cartao, .cartao-receita {
+    background: #fff;
+    border: 1px solid #e5d9c8;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+.alerta { padding: 0.8rem 1rem; border-radius: 6px; margin: 1rem 0; }
+.alerta-info, .alerta.info { background: #e6f1fb; border: 1px solid #9cc4ea; }
+.alerta-aviso, .alerta.aviso { background: #fff3cd; border: 1px solid #e6c65c; }
+.alerta-sucesso, .alerta.sucesso { background: #e3f4e3; border: 1px solid #8cc98c; }
+
+footer, .rodape {
+    text-align: center;
+    color: #666;
+    padding: 1.5rem 1rem;
+    border-top: 1px solid #e5d9c8;
+}
