@@ -39,3 +39,4 @@ class ReceitaSeeder extends Seeder
         }
     }
 }
+

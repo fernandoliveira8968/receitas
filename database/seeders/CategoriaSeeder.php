@@ -14,3 +14,4 @@ class CategoriaSeeder extends Seeder
         Categoria::create(['nome' => 'Sobremesas', 'slug' => 'sobremesas']);
     }
 }
+
