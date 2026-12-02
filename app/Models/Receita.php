@@ -30,3 +30,4 @@ class Receita extends Model
         return $this->belongsTo(Categoria::class);
     }
 }
+

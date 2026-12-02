@@ -21,3 +21,4 @@ class Categoria extends Model
         return 'slug';
     }
 }
+
