@@ -1,7 +1,7 @@
 # Receitas - TP01
 
-**Fernando Miguel Gomes Oliveira**, **22501873**
-**Desenvolvimento para Web e Dispositivos Móveis**, **PWS1**
+**Fernando Miguel Gomes Oliveira, 22501873**
+**Desenvolvimento para Web e Dispositivos Móveis, PWS1**
 
 # Introdução
 
