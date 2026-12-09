@@ -35,8 +35,8 @@ php artisan migrate:fresh --seed
 
 6. Arrancar o servidor com php artisan serve e abrir http://127.0.0.1:8000;
 
-*Este projeto teve o uso de IA para:*
-*- Criação de receitas de exemplo no ReceitasSeeder.php;*
-*- Estilização com CSS e grande parte do código HTML (boilerplate code)*
-*- Resolução de erros por falha de atenção (falta de imports, falta de virgulas ou ponto e virgulas, etc)*
-*- Revisão final de código para correção de erros e otimização de código. Sempre feito por mim manualmente, nunca com puro e único "copiar e colar"*
+# Utilização de IA
+- Criação de receitas de exemplo no ReceitasSeeder.php;
+- Estilização com CSS e grande parte do código HTML (boilerplate code)
+- Resolução de erros por falha de atenção (falta de imports, falta de virgulas ou ponto e virgulas, etc)
+- Revisão final de código para correção de erros e otimização de código. Sempre feito por mim manualmente, nunca com puro e único "copiar e colar"
