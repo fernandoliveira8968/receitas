@@ -23,13 +23,13 @@ composer install
 cp .env.example .env
 php artisan key:generate
 
-4. Criar uma base de dados vazia no MySQL com o nome "receitas" e alterar os dados no ficheiro .env e criar as tabelas e dados de exemplo;
-DB_CONNECTION=mysql
-DB_HOST=127.0.0.1
-DB_PORT=3306
-DB_DATABASE=receitas
-DB_USERNAME=root
-DB_PASSWORD=
+4. Criar uma base de dados vazia no MySQL com o nome "receitas" e alterar os dados no ficheiro .env e criar as tabelas e dados de exemplo; \
+DB_CONNECTION=mysql \
+DB_HOST=127.0.0.1 \
+DB_PORT=3306 \
+DB_DATABASE=receitas \
+DB_USERNAME=root \
+DB_PASSWORD= \
 
 php artisan migrate:fresh --seed
 
