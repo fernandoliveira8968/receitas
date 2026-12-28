@@ -6,4 +6,8 @@
         <a href="{{ route('categorias.show', $c) }}"
            class="{{ request()->is('categorias/' . $c->slug) ? 'ativo' : '' }}">{{ $c->nome }}</a>
     @endforeach
+
+    <a href="{{ route('arquitetura') }}"
+       class="{{ request()->routeIs('arquitetura') ? 'ativo' : '' }}">Arquitetura</a>
+
 </nav>

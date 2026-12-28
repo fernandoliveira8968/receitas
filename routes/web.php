@@ -16,5 +16,9 @@ Route::get('/receitas/{receita}', [ReceitaController::class, 'show'])
     
     ->name('categorias.show');
 
+Route::view('/arquitetura', 'arquitetura')
+    ->name('arquitetura');
+
+
 Route::fallback(fn () => response()->view('errors.404', [], 404));
 
