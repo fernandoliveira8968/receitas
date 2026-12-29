@@ -16,9 +16,13 @@
         <noscript><button type="submit">Filtrar</button></noscript>
     </form>
 
-    @forelse ($receitas as $receita)
-        <x-cartao-receita :receita="$receita" />
-    @empty
+    @if ($receitas->isEmpty())
         <x-alerta tipo="aviso">Não há receitas com esta dificuldade.</x-alerta>
-    @endforelse
+        @else
+            <div class="grelha-receitas">
+                @foreach ($receitas as $receita)
+                    <x-cartao-receita :receita="$receita" />
+                @endforeach
+            </div>
+        @endif
 @endsection
