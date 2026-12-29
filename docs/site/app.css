@@ -1,0 +1,146 @@
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    background: #faf6f0;
+    color: #2b2b2b;
+    line-height: 1.6;
+}
+
+main, .conteudo {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 1.5rem 1rem;
+}
+
+h1, h2 { color: #7a2e0e; }
+
+a { color: #b5441a; }
+
+code {
+    background: #f0e6d8;
+    padding: 0.1rem 0.35rem;
+    border-radius: 4px;
+    font-size: 0.92em;
+}
+
+.menu {
+    background: #7a2e0e;
+    padding: 0.8rem 1rem;
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.menu a {
+    color: #fff;
+    text-decoration: none;
+    padding: 0.25rem 0.65rem;
+    border-radius: 4px;
+}
+
+.menu a:hover { background: rgba(255, 255, 255, 0.2); }
+.menu a.ativo { background: #fff; color: #7a2e0e; }
+
+.filtro { margin-bottom: 1.5rem; }
+.filtro select { padding: 0.3rem 0.5rem; margin-left: 0.4rem; }
+
+.meta { color: #666; font-style: italic; }
+
+.grelha-receitas {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1rem;
+}
+
+.cartao, .cartao-receita {
+    background: #fff;
+    border: 1px solid #e5d9c8;
+    border-radius: 8px;
+    padding: 1.1rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.grelha-receitas .cartao,
+.grelha-receitas .cartao-receita {
+    margin-bottom: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.grelha-receitas .cartao:hover,
+.grelha-receitas .cartao-receita:hover {
+    border-color: #c9a982;
+    box-shadow: 0 4px 10px rgba(122, 46, 14, 0.08);
+}
+
+.cartao h2, .cartao-receita h2 {
+    margin-top: 0;
+    font-size: 1.2rem;
+}
+
+.fluxo-arquitetura {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 0.75rem;
+    margin: 1rem 0 1.5rem;
+}
+
+.fluxo-arquitetura .etapa {
+    background: #fff;
+    border: 1px solid #e5d9c8;
+    border-left: 4px solid #7a2e0e;
+    border-radius: 6px;
+    padding: 0.75rem 0.9rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.fluxo-arquitetura .etapa span {
+    font-size: 0.92rem;
+    color: #555;
+}
+
+.tabela-wrapper {
+    overflow-x: auto;
+    margin: 1rem 0 1.5rem;
+}
+
+.tabela-arquitetura {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border: 1px solid #e5d9c8;
+}
+
+.tabela-arquitetura th,
+.tabela-arquitetura td {
+    text-align: left;
+    padding: 0.65rem 0.75rem;
+    border-bottom: 1px solid #e5d9c8;
+    vertical-align: top;
+}
+
+.tabela-arquitetura th {
+    background: #f5ede2;
+    color: #7a2e0e;
+}
+
+.alerta { padding: 0.8rem 1rem; border-radius: 6px; margin: 1rem 0; }
+.alerta-info, .alerta.info { background: #e6f1fb; border: 1px solid #9cc4ea; }
+.alerta-aviso, .alerta.aviso { background: #fff3cd; border: 1px solid #e6c65c; }
+.alerta-sucesso, .alerta.sucesso { background: #e3f4e3; border: 1px solid #8cc98c; }
+
+footer, .rodape {
+    text-align: center;
+    color: #666;
+    padding: 1.5rem 1rem;
+    border-top: 1px solid #e5d9c8;
+    margin-top: 2rem;
+}

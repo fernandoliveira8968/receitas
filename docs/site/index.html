@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Documentação · Receitas</title>
+    <link rel="stylesheet" href="app.css">
+</head>
+<body>
+    <nav class="menu">
+        <a href="https://receitas.fernandoliveira8968.me/receitas">Receitas</a>
+        <a href="#utilizacao" class="ativo">Documentação</a>
+        <a href="#rotas">Rotas</a>
+        <a href="#referencia">Referência</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+
+    <main>
+        <h1>Portal de Documentação — Receitas</h1>
+        <p class="meta">Guia de utilização, rotas disponíveis e referência rápida da aplicação.</p>
+
+        <section id="utilizacao" class="cartao">
+            <h2>Como utilizar a aplicação</h2>
+            <p>
+                A aplicação principal lista receitas organizadas nas categorias
+                <strong>Pratos Principais</strong>, <strong>Sobremesas</strong> e
+                <strong>Sopas</strong>, com filtro por nível de dificuldade
+                (<code>facil</code>, <code>media</code> e <code>dificil</code>).
+            </p>
+            <p>
+                <a href="https://receitas.fernandoliveira8968.me/receitas">Abrir aplicação de receitas →</a>
+            </p>
+        </section>
+
+        <section id="rotas" class="cartao">
+            <h2>Rotas da aplicação principal</h2>
+            <div class="tabela-wrapper">
+                <table class="tabela-arquitetura">
+                    <thead>
+                        <tr>
+                            <th>Caminho</th>
+                            <th>Descrição</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>/</code></td>
+                            <td>Redireciona para <code>/receitas</code>.</td>
+                        </tr>
+                        <tr>
+                            <td><code>/receitas</code></td>
+                            <td>Lista de receitas com filtro por dificuldade.</td>
+                        </tr>
+                        <tr>
+                            <td><code>/receitas/{id}</code></td>
+                            <td>Página de detalhe da receita selecionada.</td>
+                        </tr>
+                        <tr>
+                            <td><code>/categorias/{categoria}</code></td>
+                            <td>Lista de receitas filtradas por categoria.</td>
+                        </tr>
+                        <tr>
+                            <td><code>/arquitetura</code></td>
+                            <td>Explicação do fluxo DNS, firewalls, Nginx e portas.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="referencia" class="cartao">
+            <h2>Referência rápida de cozinha</h2>
+            <div class="tabela-wrapper">
+                <table class="tabela-arquitetura">
+                    <thead>
+                        <tr>
+                            <th>Medida</th>
+                            <th>Equivalência aproximada</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1 colher de chá</td>
+                            <td>5 ml</td>
+                        </tr>
+                        <tr>
+                            <td>1 colher de sopa</td>
+                            <td>15 ml</td>
+                        </tr>
+                        <tr>
+                            <td>1 chávena</td>
+                            <td>240 ml</td>
+                        </tr>
+                        <tr>
+                            <td>Forno médio</td>
+                            <td>180 °C</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="faq" class="cartao">
+            <h2>Perguntas frequentes</h2>
+            <p>
+                <strong>Este portal é a mesma aplicação que o site de receitas?</strong><br>
+                Não. Trata-se de um segundo serviço web estático (<code>nginx:alpine</code>) independente,
+                publicado no seu próprio subdomínio e contentor, partilhando a mesma folha de estilos.
+            </p>
+            <p>
+                <strong>Onde está o código-fonte do projeto?</strong><br>
+                O código da aplicação, o <code>Dockerfile</code> e o <code>compose.yaml</code> estão no
+                repositório público:
+                <a href="https://github.com/fernandoliveira8968/receitas">github.com/fernandoliveira8968/receitas</a>.
+            </p>
+            <div class="alerta alerta-info">
+                A folha de estilos <code>app.css</code> é servida a partir deste próprio contentor para que o
+                portal continue independente mesmo que a aplicação principal esteja em atualização ou parada.
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        Portal de Documentação · Fernando Oliveira (22501873) · Cloud Computing — ISLA Gaia
+    </footer>
+</body>
+</html>
